@@ -1,7 +1,7 @@
-### Hi, I'm del-usi0x
+### Yo, I'm del-usi0x
 
-Blue Team, AI-assisted SOC Analyst, MSc Cybersecurity student. I investigate phishing, hunt in Windows event logs,
-and turn what I find into detection rules. I learn by working on real artefacts and CTF challenges.
+A guy who's interests parce into Cybersecurity sphere, most of my skills are Blue Team, also I'm an AI-assisted SOC Analyst, focused on: phishing triage, log analysis, detection engineering and incident
+response. MSc Cybersecurity student. I learn by investigating real artefacts and CTF challenges.
 
 **What I work on**
 
@@ -20,6 +20,4 @@ and turn what I find into detection rules. I learn by working on real artefacts 
 | [appsec-tools](https://github.com/del-usi0x/appsec-tools) | One-command AppSec pipeline: Gitleaks, npm audit, OSV-Scanner, Semgrep, header checks, OWASP ZAP |
 | [web-hardening-baseline](https://github.com/del-usi0x/web-hardening-baseline) | Defense-in-depth web baseline: nonce CSP, Trusted Types, cross-origin isolation, verified with OWASP ZAP |
 
-**Toolbox:** Wazuh · Sysmon · Windows Event Logs · Sigma · Suricata · Zeek · YARA ·
-Splunk SPL · Elastic · STIX 2.1 · Python · PowerShell · Bash · Kali Linux ·
-OWASP ZAP · Semgrep · Gitleaks · Cloudflare Workers
+**Toolbox:** Wazuh, Sysmon, Windows Event Logs, Sigma, Suricata, Zeek, YARA, Splunk SPL, Elastic, STIX 2.1, Python, PowerShell, Bash, Kali Linux, OWASP ZAP, Semgrep, Gitleaks, Cloudflare Workers
